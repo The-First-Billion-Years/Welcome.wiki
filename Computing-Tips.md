@@ -1,4 +1,3 @@
-# Computing Tips
 
 ## General
 
