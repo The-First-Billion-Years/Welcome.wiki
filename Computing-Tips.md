@@ -1,3 +1,4 @@
+Here are some general tips on computing for astrophysics and at NBI (thanks to Ken Duncan and Simon Birrer for a few of these)
 
 ## General
 
