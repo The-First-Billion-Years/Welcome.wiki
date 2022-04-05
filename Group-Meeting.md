@@ -15,7 +15,7 @@ We meet at 1pm in the DAWN lounge on Mondays according to this [schedule](https:
 
 
 
-## Some notes on presenting a paper:
+## Some notes on presenting a paper
 
 (from Victoria/UC Davis)
 
