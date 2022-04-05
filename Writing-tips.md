@@ -1,0 +1,17 @@
+## **Introductions**
+
+- Gonzalo: When writing the introduction, when do you start worrying about all the citations to the literature? Is it better to write the whole introduction first ,and then back up all your claims with references? Or maybe you do it differently... I dont think there is a correct answer to this, but some input would help
+    - Victoria: This is a good question, and I think 1) it's hardest for your first paper because you're less familiar with the literature and 2) it can be done in several different ways. I usually start without references, unless I happen to know them off the top of my head. I usually say what I think is true, and then go back and fill in the references (or have mentors help-- this is an area where it's much more efficient to have Charlotte and I tell you where to look or start looking than you feeling around blindly by yourself). I'd also recommend sending early drafts to whoever you're sending drafts to-- they'll likely have good suggestions for places to start
+    - Charlotte: This is a great question. I agree with everything Victoria said. I usually try to just write the text first, but I leave notes for myself in places where I know I need citations. I use this latex macro
+
+        ```latex
+        \newcommand{\NB}[1]{\textbf{\color{red} #1}}
+        ```
+
+        to add red text e.g.
+
+        ```latex
+        \NB{CITE}
+        ```
+
+        Then I’ll go back and fill in the citations, or ask my collaborations for suggestions for citations. As Victoria said it’s often much more efficient to ask collaborators or mentors for citation suggestions, especially when you’re working in a new area.
