@@ -4,6 +4,6 @@ Welcome to the First Billion Years group! We'll use this github organization to 
 
 - [Onboarding information](https://github.com/The-First-Billion-Years/Welcome/blob/main/onboarding.md): how to add the NBI printer, where to get lunch etc.
 
-- [Group meetings](https://github.com/The-First-Billion-Years/Welcome/blob/main/group-meeting.md): format for our weekly group meetings at 1pm on Mondays
+- [Group meetings](https://github.com/The-First-Billion-Years/Welcome/blob/main/group-meeting.md): format for our weekly group meetings at 12.45pm on Mondays
 
 - [Computing tips](https://github.com/The-First-Billion-Years/Welcome/blob/main/computing_tips.md): you can find general computing and python tips that should be useful for your research, feel free to add your own!
