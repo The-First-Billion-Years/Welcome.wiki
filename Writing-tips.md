@@ -3,6 +3,11 @@
 
     > Writing is a vital component of a modern career in astronomical research. Very few researchers, however, receive any training in how to produce high-quality written work in an efficient manner. We present a step-by-step guide to writing in astronomy. We concentrate on how to write scientific papers, and address various aspects including how to crystallise the ideas that underlie the research project, and how the paper is constructed considering the audience and the chosen journal. We also describe a number of grammar and spelling issues that often cause trouble to writers, including some that are particularly hard to master for non-native English speakers. This paper is aimed primarily at Master's and PhD level students who are presented with the daunting task of writing their first scientific paper, but more senior researchers or writing instructors may well find the ideas presented here useful. 
 
+- ["The Elements of Style"](https://daoyuan14.github.io/elos.pdf) by Strunk & White.
+
+    An old book on clear writing style. Here's an online version of an old edition. It is quite prescriptive but it is short and I think the guidelines in Section III are very useful to keep in mind when writing.
+
+
 ## **Introductions**
 
 - Gonzalo: When writing the introduction, when do you start worrying about all the citations to the literature? Is it better to write the whole introduction first ,and then back up all your claims with references? Or maybe you do it differently... I dont think there is a correct answer to this, but some input would help
