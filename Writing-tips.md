@@ -25,3 +25,9 @@
         ```
 
         Then I’ll go back and fill in the citations, or ask my collaborations for suggestions for citations. As Victoria said it’s often much more efficient to ask collaborators or mentors for citation suggestions, especially when you’re working in a new area.
+
+
+## Funding/acknowledgements
+
+Include the following in all publications:
+> [Your name] acknowledges support by the VILLUM FONDEN under grant 37459 and by the Danish National Research Foundation through grant DNRF140
