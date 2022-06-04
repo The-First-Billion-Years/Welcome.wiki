@@ -1,3 +1,5 @@
+C2 wiki https://www.computerome.dk/wiki
+
 # SSH login
 
 For easy login add the following to your `~/.ssh/config` file on your laptop:
@@ -25,8 +27,15 @@ qsub PATH_TO_SCRIPT.sh
 Check your jobs
 ```
 # check your jobs
-qstat -a
+qstat -u USER_NAME
 
 # info about job
 qstat -f JOB_ID
+```
+
+# Usage stats
+To inquire about your usage of Computerome, you can run the usage command, available through the usage_script module 
+```
+$ module load tools usage_script/2.0
+$ usage -u
 ```
