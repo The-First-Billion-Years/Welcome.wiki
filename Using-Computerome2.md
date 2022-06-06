@@ -39,3 +39,9 @@ To inquire about your usage of Computerome, you can run the usage command, avail
 $ module load tools usage_script/2.0
 $ usage -u
 ```
+
+# Copying data from C2 to your computer
+
+```
+rsync -av -e ssh c2:PATH_TO_DATA_ON_C2/* FINAL_LOCATION_ON_YOUR_LAPTOP ;  notify -message "rsync complete" &
+```
